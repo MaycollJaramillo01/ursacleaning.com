@@ -60,15 +60,30 @@ export async function POST(request: Request) {
     );
   }
 
-  const { name, email, phone, propertyType, service, message } = result.data;
+  const {
+    name,
+    company,
+    email,
+    phone,
+    location,
+    facilityType,
+    service,
+    facilitySize,
+    emergency,
+    message,
+  } = result.data;
   const emailBody = [
     `Name: ${name}`,
+    `Company: ${company}`,
     `Email: ${email}`,
-    `Phone: ${phone || "Not provided"}`,
-    `Property type: ${propertyType}`,
+    `Phone: ${phone}`,
+    `Location: ${location}`,
+    `Facility type: ${facilityType}`,
     `Service: ${service}`,
+    `Approx. size: ${facilitySize || "Not provided"}`,
+    `Emergency: ${emergency}`,
     "",
-    "Project details:",
+    "Facility notes:",
     message,
   ].join("\n");
 
@@ -76,7 +91,7 @@ export async function POST(request: Request) {
     from,
     to,
     replyTo: email,
-    subject: `Quote request: ${service}`,
+    subject: `Facility assessment: ${service}`,
     text: emailBody,
   });
 

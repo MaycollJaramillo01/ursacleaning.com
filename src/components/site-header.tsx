@@ -4,7 +4,7 @@ import { ArrowRight, ChevronDown, Menu, Phone, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { business, hasPublicPhone } from "@/config/business";
+import { business, cta, hasPublicPhone } from "@/config/business";
 import { getServiceBySlug, navigation, serviceGroups } from "@/content/en";
 import { Logo } from "./logo";
 
@@ -94,8 +94,8 @@ export function SiteHeader() {
               {business.displayPhone}
             </a>
           )}
-          <Link className="button-primary" href="/contact">
-            Request a Quote
+            <Link className="button-primary" href="/contact">
+            {cta.primaryShort}
           </Link>
         </div>
 
@@ -128,7 +128,7 @@ export function SiteHeader() {
                   Services
                 </p>
                 <p className="font-display mt-1 text-2xl font-semibold">
-                  Painting and property care
+                  Critical facilities cleaning
                 </p>
               </div>
               <Link
@@ -141,7 +141,7 @@ export function SiteHeader() {
               </Link>
             </div>
 
-            <div className="mt-5 grid grid-cols-4 gap-5 xl:gap-7">
+            <div className="mt-5 grid grid-cols-3 gap-5 xl:gap-7">
               {serviceGroups.map((group, groupIndex) => (
                 <section
                   key={group.name}
@@ -288,7 +288,7 @@ export function SiteHeader() {
               href="/contact"
               onClick={closeNavigation}
             >
-              Request a Quote
+              {cta.primaryShort}
             </Link>
           </nav>
         </div>

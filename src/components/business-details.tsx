@@ -8,7 +8,7 @@ export function BusinessDetails() {
         icon={<MapPin aria-hidden="true" size={21} strokeWidth={2} />}
         label="Service area"
       >
-        Madison, WI and surrounding areas
+        New Albany, Columbus, and Central Ohio · Los Angeles, California
       </Detail>
       <Detail
         icon={<Clock3 aria-hidden="true" size={21} strokeWidth={2} />}
@@ -17,17 +17,30 @@ export function BusinessDetails() {
         {business.openingHours[0].display}
       </Detail>
       {hasPublicPhone && (
-        <Detail
-          icon={<Phone aria-hidden="true" size={21} strokeWidth={2} />}
-          label="Phone"
-        >
-          <a
-            className="font-bold hover:underline"
-            href={`tel:${business.phone}`}
+        <>
+          <Detail
+            icon={<Phone aria-hidden="true" size={21} strokeWidth={2} />}
+            label="Ohio"
           >
-            {business.displayPhone}
-          </a>
-        </Detail>
+            <a
+              className="font-bold hover:underline"
+              href={`tel:${business.phoneOhio}`}
+            >
+              {business.displayPhoneOhio}
+            </a>
+          </Detail>
+          <Detail
+            icon={<Phone aria-hidden="true" size={21} strokeWidth={2} />}
+            label="Los Angeles"
+          >
+            <a
+              className="font-bold hover:underline"
+              href={`tel:${business.phoneLA}`}
+            >
+              {business.displayPhoneLA}
+            </a>
+          </Detail>
+        </>
       )}
       {hasPublicEmail && (
         <Detail
@@ -43,8 +56,8 @@ export function BusinessDetails() {
         </Detail>
       )}
       <p className="hairline border-t pt-5 text-sm leading-6 text-[color:var(--muted)]">
-        Wil & Co. Painting operates as a Service Area Business. No public street
-        address is listed.
+        Minority, female-owned. Licensed, bonded, and insured. Emergency work
+        should start with a phone call to the regional line.
       </p>
     </div>
   );

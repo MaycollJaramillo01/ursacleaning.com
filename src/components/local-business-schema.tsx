@@ -11,17 +11,13 @@ export function LocalBusinessSchema() {
 
   const schema = {
     "@context": "https://schema.org",
-    "@type": "HousePainter",
+    "@type": "CleaningService",
     "@id": `${siteUrl}/#business`,
     name: business.businessName,
     url: siteUrl,
     description:
-      "Locally owned residential and commercial painting company serving Madison, Wisconsin and surrounding areas.",
-    image: `${siteUrl}/images/projects/residential-exterior.jpg`,
-    founder: {
-      "@type": "Person",
-      name: business.ownerName,
-    },
+      "Critical facilities cleaning for data centers, medical facilities, cleanrooms, industrial sites, and commercial buildings in Central Ohio and Los Angeles.",
+    image: `${siteUrl}/images/projects/ursa-server-room.jpg`,
     areaServed: business.serviceAreas.map((area) => ({
       "@type": "City",
       name: area,
@@ -34,7 +30,7 @@ export function LocalBusinessSchema() {
     })),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Painting and property services",
+      name: "Critical facilities cleaning services",
       itemListElement: services.map((service) => ({
         "@type": "Offer",
         itemOffered: {

@@ -17,8 +17,8 @@ export function SiteFooter() {
         <div>
           <Logo compact />
           <p className="mt-6 max-w-sm text-sm leading-7 text-slate-300">
-            Locally owned residential and commercial painting services for
-            Madison, Wisconsin and surrounding areas.
+            Critical facilities cleaning for data centers, medical environments,
+            cleanrooms, and commercial sites in Central Ohio and Los Angeles.
           </p>
         </div>
 
@@ -46,16 +46,16 @@ export function SiteFooter() {
           <div className="mt-5 grid gap-4 text-sm text-slate-300">
             <p className="flex items-start gap-3">
               <MapPin
-                className="mt-0.5 shrink-0 text-orange-300"
+                className="mt-0.5 shrink-0 text-[color:var(--accent)]"
                 aria-hidden="true"
                 size={18}
                 strokeWidth={2}
               />
-              Madison, WI and surrounding areas
+              New Albany, Ohio · Los Angeles, California
             </p>
             <p className="flex items-start gap-3">
               <Clock3
-                className="mt-0.5 shrink-0 text-orange-300"
+                className="mt-0.5 shrink-0 text-[color:var(--accent)]"
                 aria-hidden="true"
                 size={18}
                 strokeWidth={2}
@@ -63,18 +63,32 @@ export function SiteFooter() {
               {business.openingHours[0].display}
             </p>
             {hasPublicPhone && (
-              <a
-                className="flex items-center gap-3 hover:text-white"
-                href={`tel:${business.phone}`}
-              >
-                <Phone
-                  className="shrink-0 text-orange-300"
-                  aria-hidden="true"
-                  size={18}
-                  strokeWidth={2}
-                />
-                {business.displayPhone}
-              </a>
+              <>
+                <a
+                  className="flex items-center gap-3 hover:text-white"
+                  href={`tel:${business.phoneOhio}`}
+                >
+                  <Phone
+                    className="shrink-0 text-[color:var(--accent)]"
+                    aria-hidden="true"
+                    size={18}
+                    strokeWidth={2}
+                  />
+                  Ohio {business.displayPhoneOhio}
+                </a>
+                <a
+                  className="flex items-center gap-3 hover:text-white"
+                  href={`tel:${business.phoneLA}`}
+                >
+                  <Phone
+                    className="shrink-0 text-[color:var(--accent)]"
+                    aria-hidden="true"
+                    size={18}
+                    strokeWidth={2}
+                  />
+                  LA {business.displayPhoneLA}
+                </a>
+              </>
             )}
             {hasPublicEmail && (
               <a
@@ -82,7 +96,7 @@ export function SiteFooter() {
                 href={`mailto:${business.email}`}
               >
                 <Mail
-                  className="shrink-0 text-orange-300"
+                  className="shrink-0 text-[color:var(--accent)]"
                   aria-hidden="true"
                   size={18}
                   strokeWidth={2}
@@ -115,7 +129,7 @@ export function SiteFooter() {
             © {new Date().getFullYear()} {business.businessName}. All rights
             reserved.
           </p>
-          <p>Service Area Business based in Madison, Wisconsin.</p>
+          <p>New Albany, Ohio · Los Angeles, California</p>
         </div>
       </div>
     </footer>

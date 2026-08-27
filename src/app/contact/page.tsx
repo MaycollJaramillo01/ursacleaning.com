@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { BusinessDetails } from "@/components/business-details";
 import { ContactForm } from "@/components/contact-form";
 import { PageIntro } from "@/components/page-intro";
+import { cta } from "@/config/business";
 
 export const metadata: Metadata = {
-  title: "Request a Painting Quote in Madison, WI",
+  title: "Request a Facility Assessment",
   description:
-    "Request a quote for residential painting, commercial painting, drywall, staining, pressure washing, or wallpaper installation in Madison, WI.",
+    "Request a facility assessment from URSA for data center, cleanroom, medical, industrial, or commercial cleaning in Central Ohio or Los Angeles.",
   alternates: { canonical: "/contact" },
 };
 
@@ -15,8 +16,8 @@ export default function ContactPage() {
     <main id="main-content">
       <PageIntro
         label="Contact"
-        title="Tell us about the property."
-        description="Share the service you need and a few project details to start a conversation with Wil & Co. Painting."
+        title="Request a facility assessment."
+        description="Company, facility type, location, and service needed. If the site is down, call the Ohio or Los Angeles line first."
       />
 
       <section className="section-space">
@@ -31,11 +32,11 @@ export default function ContactPage() {
           </aside>
           <div className="rounded-xl bg-[color:var(--surface)] p-6 shadow-[var(--shadow)] sm:p-8 lg:p-10">
             <h2 className="font-display text-4xl font-semibold">
-              Request a Quote
+              {cta.primary}
             </h2>
             <p className="mt-3 mb-8 max-w-xl text-sm leading-7 text-[color:var(--muted)]">
-              Fields marked by the browser as required must be completed before
-              the request can be sent.
+              Required fields must be completed before the request can be sent.
+              Emergency work should start with a phone call.
             </p>
             <ContactForm />
           </div>

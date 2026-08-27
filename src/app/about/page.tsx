@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
-import { ArrowRight, Building2, Home, MapPin } from "lucide-react";
+import { ArrowRight, Building2, MapPin, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { PageIntro } from "@/components/page-intro";
 import { QuoteBand } from "@/components/quote-band";
-import { business } from "@/config/business";
+import { business, cta } from "@/config/business";
 
 export const metadata: Metadata = {
-  title: "About Wil & Co. Painting",
+  title: "About URSA Critical Facilities Cleaning",
   description:
-    "Learn about Wil & Co. Painting, a locally owned residential and commercial painting company led by Wil Barahona in Madison, Wisconsin.",
+    "URSA is a minority, female-owned critical facilities cleaning contractor — licensed, bonded, and insured — serving New Albany, Columbus, Central Ohio, and Los Angeles.",
   alternates: { canonical: "/about" },
 };
 
@@ -18,8 +18,8 @@ export default function AboutPage() {
     <main id="main-content">
       <PageIntro
         label="About"
-        title="A local company with a clear focus."
-        description="Wil & Co. Painting serves residential and commercial properties in Madison, Wisconsin and surrounding areas."
+        title="Critical workers for critical facilities."
+        description="A minority, female-owned contractor built for data centers, medical facilities, cleanrooms, and other environments that cannot use ordinary janitorial methods."
       />
 
       <section className="section-space" aria-labelledby="owner-title">
@@ -27,8 +27,8 @@ export default function AboutPage() {
           <div className="grid grid-cols-5 gap-4">
             <div className="relative col-span-5 h-[28rem] overflow-hidden rounded-xl sm:col-span-4 sm:h-[36rem]">
               <Image
-                src="/images/projects/exterior-painting.jpg"
-                alt="Exterior painting project completed by Wil & Co. Painting"
+                src="/images/projects/ursa-server-room.jpg"
+                alt="Server room environment URSA is staffed to clean"
                 fill
                 priority
                 sizes="(max-width: 767px) 100vw, 52vw"
@@ -37,8 +37,8 @@ export default function AboutPage() {
             </div>
             <div className="relative col-span-3 col-start-3 -mt-20 hidden h-56 overflow-hidden rounded-xl border-8 border-[color:var(--background)] sm:block">
               <Image
-                src="/images/brand/wil-barahona.jpg"
-                alt="Finished deck and home exterior in the Madison area"
+                src="/images/projects/new-albany.jpg"
+                alt="New Albany, Ohio — Central Ohio coverage"
                 fill
                 sizes="28vw"
                 className="object-cover"
@@ -48,20 +48,20 @@ export default function AboutPage() {
 
           <div>
             <h2 id="owner-title" className="display-title text-5xl sm:text-6xl">
-              Led by {business.ownerName}.
+              The quality is reflected in our work.
             </h2>
             <p className="body-copy mt-6">
-              Wil & Co. Painting is a locally owned residential and commercial
-              painting company based in Madison. The service mix covers
-              painting, drywall, pressure washing, staining, and wallpaper
-              installation.
+              URSA Critical Facilities Cleaning provides around-the-clock
+              commercial cleaning for New Albany, Columbus, Central Ohio, and
+              Los Angeles. The specialized core is medical, data center, and
+              cleanroom work.
             </p>
             <p className="body-copy mt-4">
-              The company works directly with homeowners and commercial property
-              decision-makers across the Madison area.
+              Each crew is trained and closely supervised by a building
+              supervisor. The company is licensed, bonded, and insured.
             </p>
             <Link className="button-primary mt-8" href="/contact">
-              Request a Quote
+              {cta.primary}
               <ArrowRight aria-hidden="true" size={17} strokeWidth={2} />
             </Link>
           </div>
@@ -74,28 +74,31 @@ export default function AboutPage() {
       >
         <div className="site-container">
           <h2 id="company-facts" className="display-title max-w-2xl text-5xl">
-            What defines the company today.
+            What the public site already proves.
           </h2>
           <div className="hairline mt-10 grid border-y md:grid-cols-3">
             <Fact
               icon={<MapPin aria-hidden="true" size={24} strokeWidth={1.8} />}
-              title="Madison based"
+              title="Two markets"
             >
-              Serving Madison, Wisconsin and surrounding areas.
-            </Fact>
-            <Fact
-              icon={<Home aria-hidden="true" size={24} strokeWidth={1.8} />}
-              title="Residential work"
-            >
-              Interior, exterior, drywall, staining, washing, and wallpaper.
+              New Albany / Columbus / six-county Central Ohio, and Los Angeles.
+              Ohio {business.displayPhoneOhio}. LA {business.displayPhoneLA}.
             </Fact>
             <Fact
               icon={
-                <Building2 aria-hidden="true" size={24} strokeWidth={1.8} />
+                <ShieldCheck aria-hidden="true" size={24} strokeWidth={1.8} />
               }
-              title="Commercial work"
+              title="Accountability"
             >
-              Painting and related surface services for commercial properties.
+              Licensed, bonded, insured. Trained crews. Building supervisor on
+              the work.
+            </Fact>
+            <Fact
+              icon={<Building2 aria-hidden="true" size={24} strokeWidth={1.8} />}
+              title="Facility types"
+            >
+              Data centers, medical, cleanrooms, industrial, commercial, retail,
+              and emergency coverage.
             </Fact>
           </div>
         </div>

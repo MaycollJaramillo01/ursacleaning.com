@@ -1,7 +1,7 @@
-# Stock video attribution
+# Stock media attribution
 
-- **Clip:** "A Person Painting a Wood" (Pexels video 7238129)
-- **Creator:** Gabe Hollis
-- **Source:** https://www.pexels.com/video/a-person-painting-a-wood-7238129/
-- **License:** Pexels License — free to use. https://www.pexels.com/license/
-- **Local edit:** Trimmed to 10 seconds, resized to 1280×720, muted, and compressed for web delivery.
+- **Hero video:** "Inside a server room" (Mixkit 7866)
+  - Source: https://mixkit.co/free-stock-video/inside-a-server-room-7866/
+  - License: Mixkit License (free 720p download)
+- **URSA logo, server-room photo, New Albany aerial:** https://www.ursacleaning.com/
+- **Other stills:** Pexels (data center, laboratory, medical ward, industrial plant, commercial floor care, hospital emergency entrance)

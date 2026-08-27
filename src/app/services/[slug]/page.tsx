@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { QuoteBand } from "@/components/quote-band";
-import { business, hasPublicPhone, siteUrl } from "@/config/business";
+import { business, cta, hasPublicPhone, siteUrl } from "@/config/business";
 import { getServiceBySlug, services } from "@/content/en";
 import { getServiceSeo } from "@/content/service-seo";
 
@@ -29,9 +29,10 @@ export async function generateMetadata({
     description: seo.description,
     keywords: [
       service.name,
-      `${service.name} Madison WI`,
-      `${service.name} near Madison`,
-      "Wil & Co. Painting",
+      `${service.name} New Albany Ohio`,
+      `${service.name} Columbus Ohio`,
+      `${service.name} Los Angeles`,
+      "URSA Critical Facilities Cleaning",
     ],
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
@@ -83,7 +84,7 @@ export default async function ServicePage({
         mainEntityOfPage: pageUrl,
         image: `${siteUrl}${service.image}`,
         provider: {
-          "@type": "HousePainter",
+          "@type": "CleaningService",
           "@id": `${siteUrl}/#business`,
           name: business.businessName,
           url: siteUrl,
@@ -178,7 +179,7 @@ export default async function ServicePage({
             <p className="body-copy mt-7">{service.shortDescription}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link className="button-primary" href="/contact">
-                Request a Quote
+                {cta.primary}
                 <ArrowRight aria-hidden="true" size={17} strokeWidth={2} />
               </Link>
               {hasPublicPhone && (
@@ -235,7 +236,7 @@ export default async function ServicePage({
       >
         <div className="site-container grid gap-10 md:grid-cols-[0.82fr_1.18fr] md:gap-20">
           <div>
-            <p className="eyebrow">Madison, Wisconsin</p>
+            <p className="eyebrow">Ohio and Los Angeles</p>
             <h2
               id="local-service-heading"
               className="display-title mt-4 text-5xl sm:text-6xl"
@@ -247,7 +248,7 @@ export default async function ServicePage({
             <p className="body-copy">{seo.localDescription}</p>
             <p className="body-copy mt-5">{seo.planningNote}</p>
             <p className="mt-7 text-sm font-bold text-[color:var(--ink)]">
-              Serving Madison, WI and surrounding areas.
+              Ohio {business.displayPhoneOhio} · LA {business.displayPhoneLA}
             </p>
           </div>
         </div>
@@ -324,7 +325,5 @@ function relatedFallback(
   service: NonNullable<ReturnType<typeof getServiceBySlug>>,
   candidate: (typeof services)[number],
 ) {
-  return (
-    service.category === "Specialty" && candidate.category === "Residential"
-  );
+  return candidate.category === service.category;
 }

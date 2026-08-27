@@ -12,7 +12,7 @@ export function WhatsAppBubble() {
       target="_blank"
       rel="noreferrer"
       className="group fixed right-4 bottom-4 z-50 flex items-center gap-2 sm:right-6 sm:bottom-6"
-      aria-label="Chat with Wil & Co. Painting on WhatsApp"
+      aria-label="Chat with URSA on WhatsApp"
     >
       <span className="hidden rounded-full bg-white px-4 py-2 text-sm font-bold text-[#10263d] shadow-lg transition-transform group-hover:-translate-x-1 sm:block">
         Chat with us

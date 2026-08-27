@@ -3,80 +3,80 @@ import {
   ArrowRight,
   Building2,
   Clock3,
-  Droplets,
-  Home as HomeIcon,
   MapPin,
-  PaintRoller,
-  PanelsTopLeft,
   Phone,
+  Server,
+  ShieldCheck,
+  Siren,
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { HeroVideo } from "@/components/hero-video";
 import { ProjectGrid } from "@/components/project-grid";
 import { QuoteBand } from "@/components/quote-band";
-import { business, hasPublicPhone } from "@/config/business";
+import { business, cta, hasPublicPhone } from "@/config/business";
 import { getServiceBySlug, serviceGroups } from "@/content/en";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const groupIcons = [HomeIcon, Building2, PanelsTopLeft, Droplets] as const;
+const groupIcons = [Server, ShieldCheck, Siren] as const;
 
 export default function HomePage() {
   return (
     <main id="main-content">
-      <section className="relative isolate min-h-[calc(100dvh-72px)] overflow-hidden bg-[#071d35] text-white">
+      <section className="relative isolate min-h-[calc(100dvh-72px)] overflow-hidden bg-[#071525] text-white">
         <HeroVideo />
         <div className="site-container relative z-10 flex min-h-[calc(100dvh-72px)] items-end pt-28 pb-[clamp(4rem,10vh,7.5rem)] sm:pt-32">
           <div className="hero-enter max-w-[55rem]">
             <div className="border-l-2 border-[color:var(--accent)] pl-5 sm:pl-7">
-              <p className="text-xs font-extrabold tracking-[0.15em] text-[#ef6c2c] uppercase sm:text-sm">
-                Residential + Commercial Painting
+              <p className="text-xs font-extrabold tracking-[0.15em] text-[color:var(--accent)] uppercase sm:text-sm">
+                Critical infrastructure cleaning & sterilization
               </p>
               <h1 className="display-title mt-4 max-w-[54rem] text-[clamp(2.75rem,7vw,7.15rem)] leading-[0.88] text-[#f7fafc]">
-                <span className="block">Madison painting.</span>
-                <span className="block">Finished with care.</span>
+                <span className="block">Critical workers</span>
+                <span className="block">for critical facilities.</span>
               </h1>
             </div>
 
             <p className="mt-6 max-w-[39rem] text-base leading-7 text-white/82 sm:text-lg sm:leading-8">
-              Interior and exterior painting for homes and businesses across
-              Madison and surrounding areas.
+              Data centers, medical facilities, cleanrooms, and industrial sites
+              in New Albany, Columbus, Central Ohio, and Los Angeles. Licensed,
+              bonded, and insured — available around the clock.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link className="button-primary" href="/contact">
-                Request a Quote
+                {cta.primary}
                 <ArrowRight aria-hidden="true" size={17} strokeWidth={2} />
               </Link>
               {hasPublicPhone && (
                 <a
                   className="button-secondary !border-white/45 !text-white hover:!border-white"
-                  href={`tel:${business.phone}`}
+                  href={`tel:${business.phoneOhio}`}
                 >
                   <Phone aria-hidden="true" size={17} strokeWidth={2} />
-                  {business.displayPhone}
+                  Ohio {business.displayPhoneOhio}
                 </a>
               )}
               <Link
                 className="button-secondary !border-white/45 !text-white hover:!border-white"
-                href="/projects"
+                href="/services"
               >
-                View Projects
+                View Services
               </Link>
             </div>
 
             <div className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-bold tracking-[0.02em] text-white/65 sm:text-sm">
-              <span>Locally owned</span>
-              <span aria-hidden="true" className="text-[#ef6c2c]">
+              <span>Licensed · Bonded · Insured</span>
+              <span aria-hidden="true" className="text-[color:var(--accent)]">
                 •
               </span>
-              <span>Residential + commercial</span>
-              <span aria-hidden="true" className="text-[#ef6c2c]">
+              <span>24/7 coverage</span>
+              <span aria-hidden="true" className="text-[color:var(--accent)]">
                 •
               </span>
-              <span>Mon-Fri, 7 AM-6 PM</span>
+              <span>Ohio + Los Angeles</span>
             </div>
           </div>
         </div>
@@ -85,24 +85,24 @@ export default function HomePage() {
       <section aria-label="Business highlights" className="hairline border-y">
         <div className="site-container grid sm:grid-cols-2 lg:grid-cols-4">
           <Highlight
-            icon={<PaintRoller aria-hidden="true" size={20} strokeWidth={2} />}
-            title="Locally owned"
-            text={`Led by ${business.ownerName}`}
+            icon={<ShieldCheck aria-hidden="true" size={20} strokeWidth={2} />}
+            title="Ownership"
+            text="Minority, female-owned"
           />
           <Highlight
             icon={<Building2 aria-hidden="true" size={20} strokeWidth={2} />}
-            title="Property types"
-            text="Residential and commercial"
+            title="Facility types"
+            text="Critical, medical, industrial, commercial"
           />
           <Highlight
             icon={<MapPin aria-hidden="true" size={20} strokeWidth={2} />}
             title="Service area"
-            text="Madison and surrounding areas"
+            text="Central Ohio and Los Angeles"
           />
           <Highlight
             icon={<Clock3 aria-hidden="true" size={20} strokeWidth={2} />}
-            title="Business hours"
-            text="Monday-Friday, 7 AM-6 PM"
+            title="Availability"
+            text="Around-the-clock / 24-7"
           />
         </div>
       </section>
@@ -115,15 +115,16 @@ export default function HomePage() {
               id="services-title"
               className="display-title text-5xl sm:text-6xl"
             >
-              One company for the surfaces that shape your space.
+              Specialists in critical facilities. Commercial janitorial in support.
             </h2>
             <p className="body-copy mt-6">
-              Painting is the core. Drywall, staining, pressure washing, and
-              wallpaper installation complete the scope.
+              Data centers, cleanrooms, and medical environments come first.
+              Industrial and commercial programs, plus emergency response, round
+              out the coverage.
             </p>
           </div>
 
-          <div className="mt-14 grid gap-x-12 gap-y-10 md:grid-cols-2">
+          <div className="mt-14 grid gap-x-12 gap-y-10 md:grid-cols-3">
             {serviceGroups.map((group, index) => {
               const Icon = groupIcons[index];
               return (
@@ -182,11 +183,11 @@ export default function HomePage() {
               id="projects-title"
               className="display-title text-5xl sm:text-6xl"
             >
-              Real projects. Visible results.
+              The environments this work is built for.
             </h2>
             <p className="body-copy mt-5">
-              A selection of residential and commercial work completed by Wil &
-              Co. Painting.
+              URSA photographs from the current site, plus stock of the facility
+              types the company serves in Ohio and Los Angeles.
             </p>
           </div>
           <ProjectGrid limit={5} />
@@ -197,8 +198,8 @@ export default function HomePage() {
         <div className="site-container grid items-center gap-12 md:grid-cols-[1.08fr_0.92fr] md:gap-16">
           <div className="relative h-[32rem] overflow-hidden rounded-xl md:h-[42rem]">
             <Image
-              src="/images/brand/wil-barahona.jpg"
-              alt="Completed wood deck and Madison area home exterior"
+              src="/images/projects/new-albany.jpg"
+              alt="New Albany, Ohio — URSA Central Ohio coverage"
               fill
               sizes="(max-width: 767px) 100vw, 55vw"
               className="object-cover"
@@ -206,18 +207,19 @@ export default function HomePage() {
           </div>
           <div>
             <h2 id="about-title" className="display-title text-5xl sm:text-6xl">
-              Local work. Personal responsibility.
+              The quality is reflected in our work.
             </h2>
             <p className="body-copy mt-6">
-              Wil & Co. Painting is a locally owned residential and commercial
-              painting company led by Wil Barahona in Madison, Wisconsin.
+              URSA Critical Facilities Cleaning is a minority, female-owned
+              contractor. Crews are trained for specialized environments and
+              closely supervised by a building supervisor.
             </p>
             <p className="body-copy mt-4">
-              The work spans painting, drywall, exterior surface care, wood
-              staining, and wallpaper installation for homes and businesses.
+              Licensed, bonded, and insured. Around-the-clock service in New
+              Albany, Columbus, Central Ohio, and Los Angeles.
             </p>
             <Link className="button-secondary mt-8" href="/about">
-              About the Company
+              About URSA
               <ArrowRight aria-hidden="true" size={17} strokeWidth={2} />
             </Link>
           </div>
@@ -233,20 +235,23 @@ export default function HomePage() {
             id="approach-title"
             className="display-title max-w-3xl text-5xl sm:text-6xl"
           >
-            A straightforward way to start.
+            A facility assessment, not a casual message.
           </h2>
           <div className="hairline mt-12 grid gap-0 border-y md:grid-cols-4">
-            <Approach title="Describe the project">
-              Tell us about the property, surfaces, and service you need.
+            <Approach title="Describe the facility">
+              Type of environment, location, and whether the space is occupied.
             </Approach>
-            <Approach title="Confirm the scope">
-              We review the project details and what the space requires.
+            <Approach title="Confirm access and risk">
+              SOPs, PPE, insurance, and scheduling windows are reviewed before
+              a crew is assigned.
             </Approach>
-            <Approach title="Plan the work">
-              Timing and project expectations are aligned before work begins.
+            <Approach title="Staff a supervised team">
+              Trained crews work under a building supervisor — including 24/7
+              and emergency requests.
             </Approach>
-            <Approach title="Complete the finish">
-              The focus stays on the surfaces and the final appearance.
+            <Approach title="Inspect the result">
+              Quality checks close the loop so the standard holds after the
+              shift ends.
             </Approach>
           </div>
         </div>

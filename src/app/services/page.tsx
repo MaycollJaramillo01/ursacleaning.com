@@ -8,24 +8,23 @@ import { siteUrl } from "@/config/business";
 import { getServiceBySlug, serviceGroups, services } from "@/content/en";
 
 export const metadata: Metadata = {
-  title: "Painting and Property Services in Madison, WI",
+  title: "Critical Facilities Cleaning Services",
   description:
-    "Explore residential painting, commercial painting, drywall, pressure washing, deck staining, cabinet staining, and wallpaper installation in Madison, WI.",
+    "Data center, cleanroom, medical, industrial, commercial janitorial, and emergency cleaning from URSA in Central Ohio and Los Angeles.",
   alternates: { canonical: "/services" },
 };
 
 const groupImages = [
-  "/images/projects/residential-exterior.jpg",
-  "/images/projects/commercial-interior.jpg",
-  "/images/projects/drywall-repair.jpg",
-  "/images/projects/deck-staining.jpg",
+  "/images/projects/data-center.jpg",
+  "/images/projects/medical-facility.jpg",
+  "/images/projects/commercial-janitorial.jpg",
 ] as const;
 
 export default function ServicesPage() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Wil & Co. Painting services",
+    name: "URSA Critical Facilities Cleaning services",
     itemListElement: services.map((service, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -42,8 +41,8 @@ export default function ServicesPage() {
       />
       <PageIntro
         label="Services"
-        title="Work that starts with the surface."
-        description="From a single room to a commercial exterior, every service is shaped around the property and the finish it needs."
+        title="Work that starts with the facility."
+        description="Data centers, cleanrooms, medical sites, industrial floors, commercial programs, and emergency coverage — each with its own process."
       />
 
       <div className="site-container section-space grid gap-20">

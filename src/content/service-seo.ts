@@ -15,301 +15,165 @@ export type ServiceSeoContent = {
 };
 
 export const serviceSeo: Record<ServiceSlug, ServiceSeoContent> = {
-  "residential-interior-painting": {
-    title: "Residential Interior Painting in Madison, WI",
+  "data-center-cleaning": {
+    title: "Data Center Cleaning in New Albany & Columbus, Ohio",
     description:
-      "Residential interior painting for walls, ceilings, trim, and doors in Madison, WI. Request a project-specific quote from Wil & Co. Painting.",
-    localHeading: "Interior painting shaped around your Madison home",
+      "Data center and server-room cleaning for live critical environments in New Albany, Columbus, and Central Ohio. Also serving Los Angeles. Request a facility assessment from URSA.",
+    localHeading: "Data center cleaning built for New Albany and Columbus",
     localDescription:
-      "Every interior has its own light, layout, and lived-in details. We define the work around the rooms and surfaces you want to update, from walls and ceilings to the trim and doors that complete the space.",
+      "New Albany and Columbus sit on real data-center demand. URSA treats that work as a primary service: controlled-environment procedures, access to live facilities, supervised crews, and quality checks — not a paragraph on a homepage.",
     planningNote:
-      "Tell us which rooms are involved, which surfaces need attention, and what you would like to change. Those details give the estimate request a clear starting point.",
+      "Tell us the facility type, whether the room is occupied, the approximate size, and whether this is planned maintenance or emergency work. Those details start a real assessment.",
     faqs: [
       {
-        question: "Which interior surfaces can be included?",
+        question: "How is data center cleaning different from office cleaning?",
         answer:
-          "A residential interior painting scope can include walls, ceilings, trim, and doors. The exact surfaces are confirmed for each property before work is scheduled.",
+          "Data centers are occupied critical environments. The work has to respect raised floors, equipment, access rules, and uptime. URSA trains crews for that setting and keeps a building supervisor accountable for the result.",
       },
       {
-        question: "Do I need to select colors before requesting a quote?",
+        question: "Can URSA clean an active, occupied data center?",
         answer:
-          "No. You can begin by sharing the rooms, current condition, and the kind of change you want, even if final colors have not been selected.",
+          "Yes. The company is set up for around-the-clock service in live facilities, including post-construction turnovers and recurring maintenance, subject to the site's access procedures.",
       },
       {
-        question: "Is interior painting available in the Madison area?",
+        question: "Do you serve New Albany and Columbus, Ohio?",
         answer:
-          "Wil & Co. Painting serves Madison, Wisconsin and surrounding areas. Submit the property location with your request so service availability can be confirmed.",
+          "Yes. Central Ohio — including New Albany, Columbus, Delaware, and the six-county area of Franklin, Licking, Fairfield, Delaware, Knox, and Morrow — is a primary market. Call (614) 599-0183.",
       },
     ],
   },
-  "residential-exterior-painting": {
-    title: "Residential Exterior Painting in Madison, WI",
+  "cleanroom-cleaning": {
+    title: "Cleanroom Cleaning | URSA Critical Facilities Cleaning",
     description:
-      "Residential exterior painting for siding, trim, and home details in Madison, WI. Ask Wil & Co. Painting for a quote tailored to your property.",
-    localHeading: "Exterior painting for Madison-area homes",
+      "Cleanroom and sterilized-environment cleaning with trained, supervised crews in Central Ohio and Los Angeles. Request a facility assessment.",
+    localHeading: "Controlled-environment cleaning, not generic janitorial",
     localDescription:
-      "An exterior project starts with the building, its materials, and the condition of the surfaces in view. We shape the painting scope around siding, trim, and architectural details for a cohesive finished appearance.",
+      "Cleanrooms and sterilized rooms fail when the process is improvised. URSA staffs this work with crews trained for specialized environments and a building supervisor who stays on the result.",
     planningNote:
-      "When requesting an estimate, include the property type, exterior surfaces, and any visible areas of concern. An on-site review may be needed to define the scope accurately.",
+      "Share the environment type, any site SOPs, PPE expectations, and whether the space will be occupied during service.",
     faqs: [
       {
-        question: "What parts of a home exterior can be painted?",
+        question: "What is critical facilities cleaning?",
         answer:
-          "Typical project scopes can include siding, trim, and exterior accents. The materials and condition of each surface determine what should be included.",
+          "It is specialized cleaning for environments where contamination, downtime, or an untrained crew creates operational risk — data centers, medical spaces, cleanrooms, and other controlled rooms.",
       },
       {
-        question: "Why does surface condition matter for exterior painting?",
+        question: "Can you work under a facility's own SOPs?",
         answer:
-          "Coverage and preparation needs vary with the existing surface. Reviewing that condition helps create a more accurate, property-specific scope.",
+          "Yes. URSA is set up to work inside a site's access, PPE, and process requirements. Confirm those details on the assessment so the crew is briefed before arrival.",
       },
       {
-        question: "Where is residential exterior painting available?",
+        question: "Is this available in Los Angeles as well as Ohio?",
         answer:
-          "Service is available in Madison, WI and surrounding areas. Include the project location when you request a quote so availability can be confirmed.",
+          "Yes. URSA operates in Central Ohio and in the Los Angeles area. Use (310) 753-8964 for California and (614) 599-0183 for Ohio.",
       },
     ],
   },
-  "commercial-interior-painting": {
-    title: "Commercial Interior Painting in Madison, WI",
+  "medical-facility-cleaning": {
+    title: "Medical Facility Cleaning in Ohio and Los Angeles",
     description:
-      "Commercial interior painting for workplaces, common areas, and business spaces in Madison, WI. Request a clear, property-specific quote.",
-    localHeading: "Interior painting for Madison commercial spaces",
+      "Medical and clinical facility cleaning with trained crews and building-supervisor oversight. Serving Central Ohio and Los Angeles. Request a facility assessment.",
+    localHeading: "Medical environments need a trained crew, not a generic shift",
     localDescription:
-      "Commercial interiors have to support customers, teams, and day-to-day operations. We define the scope around the property, the surfaces involved, and the kind of environment the completed space needs to present.",
+      "URSA's medical work is part of the same critical-facilities offering: extensive training, close supervision, and licensed, bonded, insured coverage for facilities that cannot treat sanitation as a commodity.",
     planningNote:
-      "Share the property type, approximate areas involved, and any access or scheduling considerations. This helps frame the conversation around the way the space is actually used.",
+      "Include facility type, occupied vs. vacant, required documentation (COI, SOPs), and whether you need recurring service or a one-time turnover.",
     faqs: [
       {
-        question: "What commercial interiors can be considered?",
+        question: "Are crews trained specifically for medical facilities?",
         answer:
-          "Project requests may involve workplaces, hospitality spaces, common areas, and other commercial interiors. Each scope is reviewed individually.",
+          "Yes. URSA states that critical, medical, and cleanroom teams go through extensive training, with each crew supervised by a building supervisor.",
       },
       {
-        question: "Can common areas be included in the painting scope?",
+        question: "Can you provide a certificate of insurance?",
         answer:
-          "Yes. Walls, ceilings, and common areas can be discussed as part of a commercial interior request, depending on the property and its needs.",
+          "URSA is licensed, bonded, and insured. COI requests should be made during the assessment so coverage can be confirmed for the site.",
       },
       {
-        question: "How do I request a commercial interior estimate?",
+        question: "Do you offer 24/7 medical-facility coverage?",
         answer:
-          "Send the Madison-area property location, the spaces involved, and the best way to follow up. Wil & Co. Painting will use those details to discuss the next step.",
+          "Around-the-clock and emergency service is part of the published offering for Central Ohio and Los Angeles.",
       },
     ],
   },
-  "commercial-exterior-painting": {
-    title: "Commercial Exterior Painting in Madison, WI",
+  "industrial-cleaning": {
+    title: "Industrial Cleaning | URSA Critical Facilities Cleaning",
     description:
-      "Commercial exterior painting for buildings, siding, and trim in Madison, WI. Contact Wil & Co. Painting for a site-specific project quote.",
-    localHeading: "Commercial exteriors that present a consistent finish",
+      "Industrial facility cleaning with 24/7 scheduling for Central Ohio and Los Angeles. Licensed, bonded, and insured. Request a facility assessment.",
+    localHeading: "Industrial sites that still need a accountable contractor",
     localDescription:
-      "A commercial building exterior is part of how the property presents itself every day. We build the scope around the building, its exterior materials, and the surfaces that need a cleaner, more consistent appearance.",
+      "Industrial cleaning at URSA sits next to the critical-environment work: same licensed, bonded, insured model, same supervised crews, and scheduling that can run outside a day shift when production cannot stop.",
     planningNote:
-      "Provide the property location, building type, exterior surfaces, and any known access considerations. These details help determine what the project review needs to cover.",
+      "Describe the facility, access windows, safety requirements, and whether you need a recurring program or a project-based turnover.",
     faqs: [
       {
-        question: "Which commercial exterior surfaces can be included?",
+        question: "Can industrial work be scheduled around operations?",
         answer:
-          "A project may include building exteriors, siding, trim, and other exterior details. The final scope depends on the property's materials and condition.",
+          "Yes. URSA offers around-the-clock service so industrial and commercial sites can plan after-hours or emergency windows.",
       },
       {
-        question: "Is an exterior site review necessary?",
+        question: "Is URSA licensed, bonded, and insured?",
         answer:
-          "A site review may be needed to understand access, surface condition, and the size of the painting scope before an estimate is finalized.",
+          "Yes. That is a published claim on the current company site and should be treated as a baseline requirement for any industrial or critical facility contract.",
       },
       {
-        question: "Do you serve commercial properties in Madison?",
+        question: "Which Ohio counties do you cover?",
         answer:
-          "Wil & Co. Painting accepts commercial exterior requests in Madison, Wisconsin and surrounding areas, subject to project and location review.",
+          "The published Central Ohio coverage includes Franklin, Licking, Fairfield, Delaware, Knox, and Morrow counties, including New Albany, Columbus, and Delaware.",
       },
     ],
   },
-  "pressure-washing": {
-    title: "Pressure Washing in Madison, WI",
+  "commercial-janitorial-services": {
+    title: "Commercial Janitorial Services in Ohio and Los Angeles",
     description:
-      "Pressure washing for appropriate siding, decks, driveways, and exterior surfaces in Madison, WI. Request an estimate for your property.",
-    localHeading: "Exterior surface cleaning for Madison properties",
+      "Premium commercial janitorial programs from a critical-facilities contractor. New Albany, Columbus, Central Ohio, and Los Angeles. Request a facility assessment.",
+    localHeading: "Commercial janitorial as a supporting capability",
     localDescription:
-      "Outdoor surfaces collect visible dirt and buildup through regular exposure. Pressure washing can clean appropriate siding, decks, driveways, and other exterior areas, either as a stand-alone request or before additional exterior work.",
+      "URSA is not a generic office-cleaning brand. Commercial janitorial is available for campuses and facilities that still need a daily standard — delivered with the same supervised, insured model used on higher-spec rooms.",
     planningNote:
-      "The surface material and its present condition matter. Include photos and a short description with your request so the areas can be reviewed before the cleaning approach is discussed.",
+      "Share location (Ohio or LA), facility type, approximate size, and whether you need nights, weekends, or 24/7 coverage.",
     faqs: [
       {
-        question: "Which surfaces may be pressure washed?",
+        question: "Is URSA only for data centers?",
         answer:
-          "Appropriate siding, decks, driveways, and other exterior surfaces may be considered. Surface material and condition must be reviewed first.",
+          "No. Data centers, medical facilities, and cleanrooms are the specialized core. Commercial, industrial, retail, and emergency janitorial are also in the published service mix.",
       },
       {
-        question: "Can pressure washing be part of paint preparation?",
+        question: "Do you serve Los Angeles?",
         answer:
-          "It can be one part of preparing appropriate exterior surfaces for additional work. The overall preparation scope depends on the property.",
+          "Yes. URSA operates in the Los Angeles area and SW California with the same quality standard as Central Ohio. Call (310) 753-8964.",
       },
       {
-        question: "How can I request pressure washing in Madison?",
+        question: "Who supervises the crew?",
         answer:
-          "Send the property location, surfaces involved, and photos if available. Wil & Co. Painting will confirm whether the request is within the service area and scope.",
+          "Each cleaning crew is closely supervised by a trained building supervisor. That is part of how URSA presents the service.",
       },
     ],
   },
-  "deck-staining": {
-    title: "Deck Staining in Madison, WI",
+  "emergency-cleaning-services": {
+    title: "Emergency Cleaning Services | 24/7 URSA Response",
     description:
-      "Deck staining for boards, railings, and wood details in Madison, WI. Request a property-specific estimate from Wil & Co. Painting.",
-    localHeading: "Deck staining for Madison-area outdoor spaces",
+      "Around-the-clock emergency cleaning for critical and commercial facilities in Central Ohio and Los Angeles. Call (614) 599-0183 or (310) 753-8964.",
+    localHeading: "When the facility cannot wait for the next scheduled shift",
     localDescription:
-      "A deck is both a working surface and a visible part of the home. We define staining projects around the boards, railings, wood details, and present condition of the outdoor space.",
+      "Emergency cleaning is staffed as part of URSA's around-the-clock model — the same trained, supervised crews used on planned critical work, available in Ohio and Los Angeles.",
     planningNote:
-      "Share the approximate deck size, the areas you want stained, and photos of the current wood if possible. Existing coatings and surface condition help shape the project scope.",
+      "If this is an emergency, call the regional line first. Ohio: (614) 599-0183. Los Angeles: (310) 753-8964. The form is for assessments that can wait for a written follow-up.",
     faqs: [
       {
-        question: "What parts of a deck can be included?",
+        question: "Does URSA offer 24/7 or emergency service?",
         answer:
-          "Deck boards, railings, and other wood details can be considered. The final scope is based on the deck design and current condition.",
+          "Yes. The company publishes around-the-clock and emergency service for New Albany, Columbus, Central Ohio, and Los Angeles.",
       },
       {
-        question: "Does the existing finish affect the project?",
+        question: "Which number should I call?",
         answer:
-          "Yes. Existing coatings and the condition of the wood can affect the preparation and staining scope, so they should be reviewed before quoting.",
+          "Ohio and Central Ohio: (614) 599-0183. Los Angeles and SW California: (310) 753-8964.",
       },
       {
-        question: "Is deck staining available around Madison?",
+        question: "Can emergency work happen in an occupied facility?",
         answer:
-          "Wil & Co. Painting serves Madison, WI and surrounding areas. Include the property location and deck details in your estimate request.",
-      },
-    ],
-  },
-  "cabinet-staining": {
-    title: "Cabinet Staining in Madison, WI",
-    description:
-      "Cabinet staining for wood cabinetry and visible grain in Madison, WI. Contact Wil & Co. Painting for a project-specific estimate.",
-    localHeading: "Cabinet staining that keeps the wood character visible",
-    localDescription:
-      "Stain changes the tone of cabinetry while allowing the grain to remain part of the finished look. We review the existing wood surfaces and the desired direction before defining the cabinet staining scope.",
-    planningNote:
-      "Photos of the cabinets, their current finish, and the tone you want are useful starting points. The existing material must be evaluated before the project can be scoped.",
-    faqs: [
-      {
-        question: "What cabinetry can be considered for staining?",
-        answer:
-          "Kitchen cabinets and other suitable wood cabinetry may be considered. The material and existing finish need to be evaluated first.",
-      },
-      {
-        question: "Will the wood grain remain visible?",
-        answer:
-          "Staining is intended to work with visible wood character, but the result depends on the wood species, current finish, and selected stain direction.",
-      },
-      {
-        question: "What should I include with a cabinet staining request?",
-        answer:
-          "Include the Madison-area property location, cabinet photos, current condition, and the look you want to achieve so the request can be reviewed.",
-      },
-    ],
-  },
-  "drywall-installation": {
-    title: "Drywall Installation in Madison, WI",
-    description:
-      "Drywall installation for walls, ceilings, and replacement sections in Madison, WI. Request a residential or commercial project quote.",
-    localHeading: "Drywall installation for Madison-area projects",
-    localDescription:
-      "New and replacement drywall creates the base for a finished room. Installation requests can involve walls, ceilings, and defined sections within residential or commercial improvement projects.",
-    planningNote:
-      "Describe whether the project involves a new area or replacement section, and include dimensions or photos when available. The surrounding conditions help determine the installation scope.",
-    faqs: [
-      {
-        question: "Can drywall be installed on walls and ceilings?",
-        answer:
-          "Yes. Project scopes may include walls, ceilings, and new or replacement sections, depending on the room and surrounding structure.",
-      },
-      {
-        question: "Is drywall installation available for commercial projects?",
-        answer:
-          "Wil & Co. Painting considers both residential and commercial drywall installation requests in the Madison service area.",
-      },
-      {
-        question: "What details help with a drywall installation estimate?",
-        answer:
-          "Share the property location, the areas involved, approximate dimensions, and photos when possible. Those details help identify the next review step.",
-      },
-    ],
-  },
-  "drywall-finishing": {
-    title: "Drywall Finishing in Madison, WI",
-    description:
-      "Drywall finishing for seams, corners, walls, and ceilings in Madison, WI. Request a quote for a paint-ready surface scope.",
-    localHeading: "Drywall finishing that prepares the complete surface",
-    localDescription:
-      "Finishing brings separate drywall panels together into a continuous surface. The scope can include seams, corners, and related finish work on walls or ceilings before the next stage of the room.",
-    planningNote:
-      "Let us know whether the drywall is newly installed, partially finished, or connected to a larger repair. Photos help clarify the current stage and visible areas involved.",
-    faqs: [
-      {
-        question: "What is included in drywall finishing?",
-        answer:
-          "A drywall finishing scope may address seams, corners, and the surface preparation needed before painting. Exact needs depend on the installed drywall.",
-      },
-      {
-        question: "Can finishing be requested for ceilings?",
-        answer:
-          "Yes. Both wall and ceiling areas can be considered as part of a drywall finishing request.",
-      },
-      {
-        question: "How do I request drywall finishing in Madison?",
-        answer:
-          "Submit the property location, a description of the current drywall stage, and photos if available. Wil & Co. Painting will review the request and follow up.",
-      },
-    ],
-  },
-  "drywall-repair": {
-    title: "Drywall Repair in Madison, WI",
-    description:
-      "Drywall repair for holes, cracks, damaged wall sections, and ceilings in Madison, WI. Request an estimate for the affected area.",
-    localHeading: "Targeted drywall repair for Madison properties",
-    localDescription:
-      "A damaged area does not always require replacing the entire wall or ceiling. We define repair work around the affected section and the surface that needs to be restored for a more complete finish.",
-    planningNote:
-      "Photos, approximate dimensions, and the location of the damage help identify the likely repair scope. Any active source of moisture or ongoing damage should be addressed separately before cosmetic repair.",
-    faqs: [
-      {
-        question: "What drywall damage can be reviewed?",
-        answer:
-          "Holes, cracks, damaged sections, and ceiling areas can be reviewed. The cause and extent of the damage determine the appropriate scope.",
-      },
-      {
-        question: "Does the entire wall need to be replaced?",
-        answer:
-          "Not in every case. Some damage can be handled as a targeted repair, but the affected area must be assessed before that decision is made.",
-      },
-      {
-        question: "What should I send with a repair request?",
-        answer:
-          "Include the Madison-area property location, clear photos, approximate damage size, and any known context about what caused it.",
-      },
-    ],
-  },
-  "wallpaper-installation": {
-    title: "Wallpaper Installation in Madison, WI",
-    description:
-      "Wallpaper installation for feature walls, full rooms, and commercial interiors in Madison, WI. Request a project-specific quote.",
-    localHeading: "Wallpaper installation with attention to alignment",
-    localDescription:
-      "Wallpaper introduces pattern, scale, and texture that changes how a room reads. We define installation projects around the wall surfaces, the selected covering, and the visible alignment required by the design.",
-    planningNote:
-      "Share wall dimensions, photos, and product details for the wallpaper if already selected. Pattern repeat, surface condition, and the number of walls help frame the installation request.",
-    faqs: [
-      {
-        question: "Can wallpaper be installed on a feature wall?",
-        answer:
-          "Yes. Feature walls, full rooms, and commercial wallcovering requests can be considered, depending on the surface and selected material.",
-      },
-      {
-        question:
-          "Do I need to choose the wallpaper before requesting a quote?",
-        answer:
-          "You may begin the conversation earlier, but product details, dimensions, and pattern information are helpful for defining an accurate installation scope.",
-      },
-      {
-        question: "Is wallpaper installation available in Madison?",
-        answer:
-          "Wil & Co. Painting serves Madison, Wisconsin and surrounding areas. Include the location, wall photos, and project details with your request.",
+          "URSA is positioned for occupied critical environments. Confirm access, PPE, and any site SOPs when you call so the responding crew is briefed.",
       },
     ],
   },

@@ -4,6 +4,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { useState } from "react";
 import { useForm } from "react-hook-form";
+import { business } from "@/config/business";
 import { services } from "@/content/en";
 import { contactSchema, type ContactFormData } from "@/lib/contact-schema";
 
@@ -28,10 +29,14 @@ export function ContactForm() {
     resolver: zodResolver(contactSchema),
     defaultValues: {
       name: "",
+      company: "",
       email: "",
       phone: "",
+      location: "",
+      facilityType: "Data center",
       service: "",
-      propertyType: "Residential",
+      facilitySize: "",
+      emergency: "No",
       message: "",
       consent: false,
       website: "",
@@ -85,7 +90,7 @@ export function ContactForm() {
           strokeWidth={1.8}
         />
         <h2 className="font-display mt-5 text-4xl font-bold">
-          Request received.
+          Assessment request received.
         </h2>
         <p className="mt-3 max-w-md leading-7 text-[color:var(--muted)]">
           {submitState.message}
@@ -104,88 +109,148 @@ export function ContactForm() {
   return (
     <form className="grid gap-5" onSubmit={handleSubmit(onSubmit)} noValidate>
       <div className="grid gap-5 sm:grid-cols-2">
-        <Field label="Name" error={errors.name?.message} htmlFor="name">
+        <Field label="Full name" error={errors.name?.message} htmlFor="name">
           <input
             id="name"
             autoComplete="name"
             className={fieldClass}
-            placeholder="Your name"
+            placeholder="First and last name"
             aria-invalid={Boolean(errors.name)}
             aria-describedby={errors.name ? "name-error" : undefined}
             {...register("name")}
           />
         </Field>
-        <Field label="Email" error={errors.email?.message} htmlFor="email">
+        <Field
+          label="Company / organization"
+          error={errors.company?.message}
+          htmlFor="company"
+        >
+          <input
+            id="company"
+            autoComplete="organization"
+            className={fieldClass}
+            placeholder="Facility or company name"
+            aria-invalid={Boolean(errors.company)}
+            aria-describedby={errors.company ? "company-error" : undefined}
+            {...register("company")}
+          />
+        </Field>
+      </div>
+
+      <div className="grid gap-5 sm:grid-cols-2">
+        <Field label="Work email" error={errors.email?.message} htmlFor="email">
           <input
             id="email"
             type="email"
             autoComplete="email"
             inputMode="email"
             className={fieldClass}
-            placeholder="you@example.com"
+            placeholder="you@company.com"
             aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? "email-error" : undefined}
             {...register("email")}
           />
         </Field>
-      </div>
-
-      <div className="grid gap-5 sm:grid-cols-2">
-        <Field
-          label="Phone (optional)"
-          error={errors.phone?.message}
-          htmlFor="phone"
-        >
+        <Field label="Phone" error={errors.phone?.message} htmlFor="phone">
           <input
             id="phone"
             type="tel"
             autoComplete="tel"
             inputMode="tel"
             className={fieldClass}
-            placeholder="Your phone number"
+            placeholder="Direct phone"
             aria-invalid={Boolean(errors.phone)}
             aria-describedby={errors.phone ? "phone-error" : undefined}
             {...register("phone")}
           />
         </Field>
+      </div>
+
+      <div className="grid gap-5 sm:grid-cols-2">
         <Field
-          label="Property type"
-          error={errors.propertyType?.message}
-          htmlFor="propertyType"
+          label="Facility location / ZIP"
+          error={errors.location?.message}
+          htmlFor="location"
+        >
+          <input
+            id="location"
+            className={fieldClass}
+            placeholder="City, ZIP, or campus"
+            aria-invalid={Boolean(errors.location)}
+            aria-describedby={errors.location ? "location-error" : undefined}
+            {...register("location")}
+          />
+        </Field>
+        <Field
+          label="Facility type"
+          error={errors.facilityType?.message}
+          htmlFor="facilityType"
         >
           <select
-            id="propertyType"
+            id="facilityType"
             className={fieldClass}
-            aria-invalid={Boolean(errors.propertyType)}
-            {...register("propertyType")}
+            aria-invalid={Boolean(errors.facilityType)}
+            {...register("facilityType")}
           >
-            <option value="Residential">Residential</option>
-            <option value="Commercial">Commercial</option>
-            <option value="Not sure">Not sure</option>
+            <option value="Data center">Data center</option>
+            <option value="Cleanroom">Cleanroom</option>
+            <option value="Medical">Medical</option>
+            <option value="Industrial">Industrial</option>
+            <option value="Commercial / retail">Commercial / retail</option>
+            <option value="Other">Other</option>
           </select>
         </Field>
       </div>
 
-      <Field label="Service" error={errors.service?.message} htmlFor="service">
-        <select
-          id="service"
-          className={fieldClass}
-          aria-invalid={Boolean(errors.service)}
-          aria-describedby={errors.service ? "service-error" : undefined}
-          {...register("service")}
+      <div className="grid gap-5 sm:grid-cols-2">
+        <Field label="Service needed" error={errors.service?.message} htmlFor="service">
+          <select
+            id="service"
+            className={fieldClass}
+            aria-invalid={Boolean(errors.service)}
+            aria-describedby={errors.service ? "service-error" : undefined}
+            {...register("service")}
+          >
+            <option value="">Choose a service</option>
+            {services.map((service) => (
+              <option key={service.slug} value={service.name}>
+                {service.name}
+              </option>
+            ))}
+            <option value="Not sure">Not sure yet</option>
+          </select>
+        </Field>
+        <Field
+          label="Approx. size (optional)"
+          error={errors.facilitySize?.message}
+          htmlFor="facilitySize"
         >
-          <option value="">Choose a service</option>
-          {services.map((service) => (
-            <option key={service.slug} value={service.name}>
-              {service.name}
-            </option>
-          ))}
-          <option value="Not sure">Not sure yet</option>
+          <input
+            id="facilitySize"
+            className={fieldClass}
+            placeholder="Sq ft or room count"
+            {...register("facilitySize")}
+          />
+        </Field>
+      </div>
+
+      <Field
+        label="Emergency service?"
+        error={errors.emergency?.message}
+        htmlFor="emergency"
+      >
+        <select id="emergency" className={fieldClass} {...register("emergency")}>
+          <option value="No">No — planned assessment</option>
+          <option value="Yes">Yes — call us now if the site is down</option>
         </select>
+        <p className="mt-2 text-xs text-[color:var(--muted)]">
+          Ohio: {business.displayPhoneOhio}. Los Angeles:{" "}
+          {business.displayPhoneLA}.
+        </p>
       </Field>
 
       <Field
-        label="Project details"
+        label="Facility notes"
         error={errors.message?.message}
         htmlFor="message"
       >
@@ -193,7 +258,7 @@ export function ContactForm() {
           id="message"
           rows={6}
           className={`${fieldClass} resize-y py-3`}
-          placeholder="Tell us about the property, the surfaces, and what you would like to change."
+          placeholder="Occupied vs. vacant, access rules, SOPs, COI needs, and the outcome you need."
           aria-invalid={Boolean(errors.message)}
           aria-describedby={errors.message ? "message-error" : "message-help"}
           {...register("message")}
@@ -226,7 +291,8 @@ export function ContactForm() {
             {...register("consent")}
           />
           <span>
-            I agree that Wil & Co. Painting may contact me about this request.
+            I agree that URSA Critical Facilities Cleaning may contact me about
+            this assessment request.
           </span>
         </label>
         {errors.consent?.message && (
@@ -253,7 +319,7 @@ export function ContactForm() {
         type="submit"
         disabled={isSubmitting}
       >
-        {isSubmitting ? "Sending request..." : "Request a Quote"}
+        {isSubmitting ? "Sending request..." : "Request Facility Assessment"}
         {!isSubmitting && (
           <ArrowRight aria-hidden="true" size={17} strokeWidth={2} />
         )}

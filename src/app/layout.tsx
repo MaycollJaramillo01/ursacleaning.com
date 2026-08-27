@@ -2,11 +2,9 @@ import type { Metadata } from "next";
 import { Barlow_Condensed, Manrope } from "next/font/google";
 import type { ReactNode } from "react";
 import { CallBubble } from "@/components/call-bubble";
-import { GoogleAdsTag } from "@/components/google-ads-tag";
 import { LocalBusinessSchema } from "@/components/local-business-schema";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { WhatsAppBubble } from "@/components/whatsapp-bubble";
 import { business, siteUrl } from "@/config/business";
 import "./globals.css";
 
@@ -26,11 +24,12 @@ const barlowCondensed = Barlow_Condensed({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Painting Services in Madison, WI | Wil & Co. Painting",
-    template: "%s | Wil & Co. Painting",
+    default:
+      "Critical Facilities Cleaning in Ohio & Los Angeles | URSA",
+    template: "%s | URSA Critical Facilities Cleaning",
   },
   description:
-    "Residential and commercial painting, drywall, pressure washing, deck staining, cabinet staining, and wallpaper installation in Madison, WI.",
+    "Data center, cleanroom, medical, industrial, and commercial janitorial cleaning. Licensed, bonded, and insured. 24/7 service in New Albany, Columbus, Central Ohio, and Los Angeles.",
   applicationName: business.businessName,
   alternates: { canonical: "/" },
   openGraph: {
@@ -38,24 +37,24 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: business.businessName,
-    title: "Painting Services in Madison, WI | Wil & Co. Painting",
+    title: "Critical Facilities Cleaning | URSA",
     description:
-      "Local residential and commercial painting services for Madison, Wisconsin and surrounding areas.",
+      "Specialized cleaning for data centers, medical facilities, and controlled environments in Central Ohio and Los Angeles.",
     images: [
       {
-        url: "/images/projects/residential-exterior.jpg",
-        width: 1600,
-        height: 2000,
-        alt: "Residential exterior painting by Wil & Co. Painting",
+        url: "/images/projects/ursa-server-room.jpg",
+        width: 1024,
+        height: 661,
+        alt: "Server room after critical facilities cleaning by URSA",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wil & Co. Painting | Madison, WI",
+    title: "URSA Critical Facilities Cleaning",
     description:
-      "Residential and commercial painting services in Madison, Wisconsin.",
-    images: ["/images/projects/residential-exterior.jpg"],
+      "Data center, medical, cleanroom, and commercial janitorial cleaning in Ohio and Los Angeles.",
+    images: ["/images/projects/ursa-server-room.jpg"],
   },
   robots: {
     index: true,
@@ -69,9 +68,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       lang="en-US"
       className={`${manrope.variable} ${barlowCondensed.variable}`}
     >
-      <head>
-        <GoogleAdsTag />
-      </head>
       <body>
         <a className="skip-link" href="#main-content">
           Skip to main content
@@ -81,7 +77,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         {children}
         <SiteFooter />
         <CallBubble />
-        <WhatsAppBubble />
       </body>
     </html>
   );

@@ -6,43 +6,67 @@ export type OpeningHoursEntry = {
 };
 
 export const business = {
-  businessName: "Wil & Co. Painting",
-  legalName: "", // TODO: Confirm the registered legal business name.
-  ownerName: "Wil Barahona",
-  phone: "+16083326263", // E.164 for tel: links and schema telephone.
-  displayPhone: "+1 (608) 332-6263",
-  email: "", // TODO: Confirm the public business email address.
-  streetAddress: "", // Service Area Business: do not add a private home address.
-  city: "Madison",
-  state: "WI",
-  postalCode: "", // TODO: Add only if a public business ZIP code is confirmed.
+  businessName: "URSA Critical Facilities Cleaning",
+  legalName: "URSA Critical Facilities Cleaning",
+  ownerName: "",
+  phone: "+16145990183",
+  displayPhone: "(614) 599-0183",
+  phoneOhio: "+16145990183",
+  displayPhoneOhio: "(614) 599-0183",
+  phoneLA: "+13107538964",
+  displayPhoneLA: "(310) 753-8964",
+  email: "ursacleaning23@gmail.com",
+  streetAddress: "",
+  city: "New Albany",
+  state: "OH",
+  postalCode: "43054",
   country: "US",
-  latitude: "", // TODO: Confirm coordinates before adding LocalBusiness geo data.
-  longitude: "", // TODO: Confirm coordinates before adding LocalBusiness geo data.
-  serviceAreas: ["Madison, WI"] as const,
+  latitude: "",
+  longitude: "",
+  serviceAreas: [
+    "New Albany, OH",
+    "Columbus, OH",
+    "Central Ohio",
+    "Los Angeles, CA",
+  ] as const,
   openingHours: [
     {
-      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "07:00",
-      closes: "18:00",
-      display: "Monday-Friday, 7:00 AM-6:00 PM",
+      days: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
+      opens: "00:00",
+      closes: "23:59",
+      display: "Around-the-clock / 24-7 service",
     },
   ] as const satisfies readonly OpeningHoursEntry[],
-  googleBusinessProfileUrl: "", // TODO: Confirm the Google Business Profile URL.
-  googleMapsUrl: "", // TODO: Confirm the Google Maps URL.
-  googleReviewUrl: "", // TODO: Confirm the direct Google review URL.
-  facebookUrl: "", // TODO: Confirm the official Facebook URL.
-  instagramUrl: "", // TODO: Confirm the official Instagram URL.
-  youtubeUrl: "", // TODO: Confirm the official YouTube URL.
-  whatsappNumber: "16083326263", // Business phone listed by BBB; confirm it remains WhatsApp-enabled.
+  googleBusinessProfileUrl: "",
+  googleMapsUrl: "",
+  googleReviewUrl: "",
+  facebookUrl: "",
+  instagramUrl: "",
+  youtubeUrl: "",
+  whatsappNumber: "",
   whatsappMessage:
-    "Hi Wil & Co. Painting, I would like to request a painting estimate.",
-  licenseNumber: "", // TODO: Add only if a relevant license is confirmed.
-  insuranceText: "", // TODO: Add only after insurance language is confirmed.
-  yearsOfExperience: "", // TODO: Confirm before publishing any experience claim.
+    "Hi URSA, I would like to request a facility assessment.",
+  licenseNumber: "",
+  insuranceText: "Licensed, bonded, and insured",
+  yearsOfExperience: "",
 } as const;
 
-export const siteUrl = "https://www.wilandcopainting.com";
+export const siteUrl = "https://www.ursacleaning.com";
+
+export const cta = {
+  primary: "Request Facility Assessment",
+  primaryShort: "Request Assessment",
+  callOhio: `Call Ohio ${business.displayPhoneOhio}`,
+  callLA: `Call LA ${business.displayPhoneLA}`,
+} as const;
 
 export const hasPublicPhone = Boolean(business.phone && business.displayPhone);
 export const hasPublicEmail = Boolean(business.email);

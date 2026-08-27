@@ -60,13 +60,13 @@ export function HeroVideo() {
         loop
         playsInline
         preload="metadata"
-        poster="/images/hero/professional-painting-crew-poster.jpg"
+        poster="/images/hero/data-center-poster.jpg"
         aria-hidden="true"
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
       >
         <source
-          src="/videos/professional-painting-crew-pexels-34696966.mp4"
+          src="/videos/data-center-stock.mp4"
           type="video/mp4"
         />
       </video>

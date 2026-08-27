@@ -4,9 +4,9 @@ import { ProjectGrid } from "@/components/project-grid";
 import { QuoteBand } from "@/components/quote-band";
 
 export const metadata: Metadata = {
-  title: "Painting Projects in Madison, WI",
+  title: "Facilities and Coverage",
   description:
-    "View real residential and commercial painting, staining, drywall, and wallcovering projects by Wil & Co. Painting.",
+    "Environments URSA is built to serve — data centers, medical facilities, cleanrooms, industrial sites, and commercial interiors in Ohio and Los Angeles.",
   alternates: { canonical: "/projects" },
 };
 
@@ -15,8 +15,8 @@ export default function ProjectsPage() {
     <main id="main-content">
       <PageIntro
         label="Projects"
-        title="The work speaks in surfaces."
-        description="Real project photography from residential and commercial work completed by Wil & Co. Painting."
+        title="Environments this work is built for."
+        description="Photography from the current URSA site plus stock of the facility types served in Central Ohio and Los Angeles."
       />
       <section
         className="site-container section-space"
