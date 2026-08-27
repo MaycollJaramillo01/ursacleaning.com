@@ -51,7 +51,7 @@ export function HeroVideo() {
   };
 
   return (
-    <div className="hero-image-enter absolute inset-0 bg-[#071d35]">
+    <div className="hero-image-enter absolute inset-0 bg-[color:var(--brand-strong)]">
       <video
         ref={videoRef}
         className="h-full w-full scale-[1.02] object-cover object-[52%_center] sm:origin-left sm:scale-[1.22] sm:object-center"
@@ -72,16 +72,16 @@ export function HeroVideo() {
       </video>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(7,29,53,0.98)_0%,rgba(7,29,53,0.88)_38%,rgba(7,29,53,0.48)_68%,rgba(7,29,53,0.18)_100%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(26,40,64,0.98)_0%,rgba(26,40,64,0.88)_38%,rgba(26,40,64,0.48)_68%,rgba(26,40,64,0.18)_100%)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-[58%] bg-gradient-to-t from-[#071d35]/90 via-[#071d35]/35 to-transparent"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-[58%] bg-gradient-to-t from-[color:var(--brand-strong)]/90 via-[color:var(--brand-strong)]/35 to-transparent"
       />
       <button
         type="button"
         onClick={togglePlayback}
-        className="absolute top-5 right-5 inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border border-white/35 bg-[#071d35]/75 text-white backdrop-blur-sm transition-colors hover:bg-[#071d35] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        className="absolute top-5 right-5 inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border border-white/35 bg-[color:var(--brand-strong)]/75 text-white backdrop-blur-sm transition-colors hover:bg-[color:var(--brand-strong)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         aria-label={
           isPlaying ? "Pause background video" : "Play background video"
         }

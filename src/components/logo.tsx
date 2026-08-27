@@ -5,7 +5,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
   return (
     <Link
       href="/"
-      className="inline-flex shrink-0 items-center rounded-lg bg-black px-2 py-1"
+      className="inline-flex shrink-0 items-center rounded-md bg-white px-2.5 py-1.5 shadow-sm ring-1 ring-[color:var(--line)]"
       aria-label="URSA Critical Facilities Cleaning home"
     >
       <Image

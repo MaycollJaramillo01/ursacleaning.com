@@ -9,38 +9,20 @@
 }
 
 :root {
-  color-scheme: light dark;
-  --background: #f5f7f9;
+  color-scheme: light;
+  --background: #f4f6f8;
   --surface: #ffffff;
-  --surface-raised: #eef2f5;
-  --ink: #10263d;
-  --muted: #536577;
-  --line: #cdd6df;
-  --brand: #0b1f3a;
-  --brand-strong: #071525;
-  --accent: #c9a227;
-  --accent-hover: #b08c1b;
-  --on-brand: #f8fafc;
-  --focus: #e6c85a;
-  --shadow: 0 20px 60px rgb(13 42 74 / 0.12);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0c1824;
-    --surface: #12263a;
-    --surface-raised: #183047;
-    --ink: #edf3f7;
-    --muted: #b6c4cf;
-    --line: #355069;
-    --brand: #173a5b;
-    --brand-strong: #071525;
-    --accent: #d4b44a;
-    --accent-hover: #e4c56a;
-    --on-brand: #f7fafc;
-    --focus: #f2b544;
-    --shadow: 0 20px 60px rgb(2 12 24 / 0.35);
-  }
+  --surface-raised: #eef1f5;
+  --ink: #243650;
+  --muted: #5a6880;
+  --line: #d2d9e2;
+  --brand: #304060;
+  --brand-strong: #1a2840;
+  --accent: #f0c800;
+  --accent-hover: #ddb000;
+  --on-brand: #ffffff;
+  --focus: #f0d000;
+  --shadow: 0 20px 60px rgb(48 64 96 / 0.14);
 }
 
 * {
@@ -161,7 +143,7 @@ textarea {
 .button-primary {
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: #ffffff;
+  color: var(--brand-strong);
 }
 
 .button-primary:hover {
@@ -180,9 +162,9 @@ textarea {
 }
 
 .button-light {
-  border: 1px solid #f8fafc;
-  background: #f8fafc;
-  color: #0d2a4a;
+  border: 1px solid var(--on-brand);
+  background: var(--on-brand);
+  color: var(--brand-strong);
 }
 
 .button-primary:active,

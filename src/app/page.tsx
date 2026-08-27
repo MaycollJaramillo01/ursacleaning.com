@@ -26,7 +26,7 @@ const groupIcons = [Server, ShieldCheck, Siren] as const;
 export default function HomePage() {
   return (
     <main id="main-content">
-      <section className="relative isolate min-h-[calc(100dvh-72px)] overflow-hidden bg-[#071525] text-white">
+      <section className="relative isolate min-h-[calc(100dvh-72px)] overflow-hidden bg-[color:var(--brand-strong)] text-white">
         <HeroVideo />
         <div className="site-container relative z-10 flex min-h-[calc(100dvh-72px)] items-end pt-28 pb-[clamp(4rem,10vh,7.5rem)] sm:pt-32">
           <div className="hero-enter max-w-[55rem]">
