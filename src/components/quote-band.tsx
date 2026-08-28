@@ -10,7 +10,7 @@ export function QuoteBand() {
           <h2 className="display-title max-w-3xl text-4xl sm:text-5xl">
             Request a facility assessment.
           </h2>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-slate-300">
+          <p className="mt-4 max-w-2xl text-base leading-7 text-[color:var(--on-brand-muted)]">
             Ohio: {business.displayPhoneOhio}. Los Angeles:{" "}
             {business.displayPhoneLA}. Tell us the facility type, location, and
             whether the space is occupied.
@@ -22,12 +22,9 @@ export function QuoteBand() {
             <ArrowRight aria-hidden="true" size={17} strokeWidth={2} />
           </Link>
           {hasPublicPhone && (
-            <a
-              className="button-secondary border-white/40 text-white"
-              href={`tel:${business.phone}`}
-            >
+            <a className="button-on-dark" href={`tel:${business.phoneOhio}`}>
               <Phone aria-hidden="true" size={17} strokeWidth={2} />
-              {business.displayPhone}
+              Ohio {business.displayPhoneOhio}
             </a>
           )}
         </div>

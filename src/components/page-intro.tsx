@@ -8,7 +8,7 @@ export function PageIntro({
   description: string;
 }) {
   return (
-    <section className="surface-section hairline border-b">
+    <section className="tint-section hairline border-b">
       <div className="site-container py-16 sm:py-20 lg:py-24">
         {label && <p className="eyebrow">{label}</p>}
         <h1 className="display-title max-w-5xl text-6xl sm:text-7xl lg:text-8xl">

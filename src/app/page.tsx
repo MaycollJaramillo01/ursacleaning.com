@@ -52,17 +52,14 @@ export default function HomePage() {
               </Link>
               {hasPublicPhone && (
                 <a
-                  className="button-secondary !border-white/45 !text-white hover:!border-white"
+                  className="button-on-dark"
                   href={`tel:${business.phoneOhio}`}
                 >
                   <Phone aria-hidden="true" size={17} strokeWidth={2} />
                   Ohio {business.displayPhoneOhio}
                 </a>
               )}
-              <Link
-                className="button-secondary !border-white/45 !text-white hover:!border-white"
-                href="/services"
-              >
+              <Link className="button-on-dark" href="/services">
                 View Services
               </Link>
             </div>
@@ -82,7 +79,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-label="Business highlights" className="hairline border-y">
+      <section aria-label="Business highlights" className="brand-band hairline border-y border-white/10">
         <div className="site-container grid sm:grid-cols-2 lg:grid-cols-4">
           <Highlight
             icon={<ShieldCheck aria-hidden="true" size={20} strokeWidth={2} />}
@@ -194,7 +191,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-space" aria-labelledby="about-title">
+      <section className="tint-section section-space" aria-labelledby="about-title">
         <div className="site-container grid items-center gap-12 md:grid-cols-[1.08fr_0.92fr] md:gap-16">
           <div className="relative h-[32rem] overflow-hidden rounded-xl md:h-[42rem]">
             <Image
@@ -272,11 +269,11 @@ function Highlight({
   text: string;
 }) {
   return (
-    <div className="hairline flex gap-3 border-b py-5 sm:px-5 sm:first:pl-0 lg:border-r lg:border-b-0 lg:last:border-r-0 lg:last:pr-0">
+    <div className="flex gap-3 border-white/10 border-b py-5 sm:px-5 sm:first:pl-0 lg:border-r lg:border-b-0 lg:last:border-r-0 lg:last:pr-0">
       <div className="mt-0.5 text-[color:var(--accent)]">{icon}</div>
       <div>
         <h2 className="text-sm font-extrabold">{title}</h2>
-        <p className="mt-1 text-xs leading-5 text-[color:var(--muted)]">
+        <p className="mt-1 text-xs leading-5 text-[color:var(--on-brand-muted)]">
           {text}
         </p>
       </div>
